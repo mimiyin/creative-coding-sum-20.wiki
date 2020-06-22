@@ -1,5 +1,5 @@
 # Week 0: Pre-work
-   * WATCH Videos 1.1 - 1.4 of Code! Programming with p5.js (~1 hour) | Consult the p5.js reference.
+   * WATCH Videos 1.1 - 1.4 of Code! Programming with p5.js (~1 hour) | Consult the [p5.js reference](https://p5js.org/reference/).
    * DO
       * Sign up for an account on http://github.com
       * Sign into https://editor.p5js.org/ with your github account.
