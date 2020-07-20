@@ -19,6 +19,7 @@
 
 # Week 1-1: Variables
    * RESOURCES FROM CLASS:
+      * [Miro Board](https://miro.com/app/board/o9J_koncQcA=/)
       * [The Cube Clock](http://www.florianjenett.de/one-perfect-cube/)
       * [Josef Albers](https://www.google.com/search?q=josef+albers&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjZ4uKZqtzqAhXFgnIEHWaIAj4Q_AUoAXoECB8QAw&biw=1354&bih=974) | [Color Theory in Code](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
       * [Dwarf Fortress](https://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html)
