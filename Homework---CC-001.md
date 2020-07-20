@@ -13,6 +13,7 @@
 * Christina Lan -- [first p5 sketch](https://www.xlaenz.com/blog.html)
 * Helen Wu -- [Little Duck](https://editor.p5js.org/HelenWu/present/bZj6IniRn)
 * Michael Morran -- [First Code Drawing...](https://michaelhenrymorran.com/blog/first-code-drawing)
+* Daniel Park -- [Blind Contour](https://www.notion.so/itsdpark/Creative-Coding-e7fed31b81624fa6adb91beecc6f24b6)
 
 
 ***
