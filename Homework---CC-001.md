@@ -11,6 +11,7 @@
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Maria Maciak -- (https://editor.p5js.org/BabyBaba/sketches/YtwhDurp1) 
 * Christina Lan -- [first p5 sketch](https://www.xlaenz.com/blog.html)
+* Helen Wu -- [Little Duck](https://editor.p5js.org/HelenWu/present/bZj6IniRn)
 
 
 ***
