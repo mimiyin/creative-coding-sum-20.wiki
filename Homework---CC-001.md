@@ -19,6 +19,7 @@
 * Skyler Pierce -- [Abyss Self-Portrait] (https://editor.p5js.org/skylerpierce/sketches/CnA9itqeq) 
 * Adam Colestock -- [Opsies](https://editor.p5js.org/bits_and_pieces/sketches/DL-FYeXizw)
 * George Faya --- [city nightscape] (https://editor.p5js.org/n1n0brav0/sketches/GcXfqEOQu)
+* Dorian Janezic -- [angry T] (https://editor.p5js.org/dtj5179/sketches/hIlXvEyFg)
 ***
 
 # Week 1-1: Variables Due Wed 7/22
