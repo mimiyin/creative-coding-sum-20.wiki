@@ -10,7 +10,7 @@
 ### Post Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Maria Maciak -- (https://editor.p5js.org/BabyBaba/sketches/YtwhDurp1) 
-* Christina Lan -- [first p5 sketch](https://www.xlaenz.com/blog.html)
+* Christina Lan -- [first p5 sketch](https://www.xlaenz.com/blog.html), [edit](https://editor.p5js.org/christinalan/sketches/19kLjVDU3)
 * Helen Wu -- [Little Duck](https://editor.p5js.org/HelenWu/present/bZj6IniRn)
 * Michael Morran -- [First Code Drawing...](https://michaelhenrymorran.com/blog/first-code-drawing)
 * Daniel Park -- [Blind Contour](https://www.notion.so/itsdpark/Week-0-Pre-work-fb8b4e248393462987c8003361e93f94)
