@@ -17,7 +17,7 @@
 
 ***
 
-# Week 1-1: Variables
+# Week 1-1: Variables Due Wed 7/22
    * RESOURCES FROM CLASS:
       * [Miro Board](https://miro.com/app/board/o9J_koncQcA=/)
       * [The Cube Clock](http://www.florianjenett.de/one-perfect-cube/)
