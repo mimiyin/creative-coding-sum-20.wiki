@@ -14,7 +14,7 @@
 * Helen Wu -- [Little Duck](https://editor.p5js.org/HelenWu/present/bZj6IniRn)
 * Michael Morran -- [First Code Drawing...](https://michaelhenrymorran.com/blog/first-code-drawing)
 * Daniel Park -- [Blind Contour](https://www.notion.so/itsdpark/Creative-Coding-e7fed31b81624fa6adb91beecc6f24b6)
-* Haoqi Xia -- [pre-hw](https://editor.p5js.org/xhq4300966/present/7py0Eqf15)
+* Haoqi Xia -- [pre-hw](https://editor.p5js.org/xhq4300966/sketches/7py0Eqf15)
 
 ***
 
