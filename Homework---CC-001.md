@@ -17,6 +17,7 @@
 * Haoqi Xia -- [pre-hw](https://editor.p5js.org/xhq4300966/sketches/7py0Eqf15)
 * Enrique García -- [blog post](http://egarciaa.com/blog/2020/07/20/creative-coding-pre-work/)
 * Skyler Pierce -- [Abyss Self-Portrait] (https://editor.p5js.org/skylerpierce/sketches/CnA9itqeq) 
+* Adam Colestock -- [Opsies](https://editor.p5js.org/bits_and_pieces/sketches/DL-FYeXizw)
 
 ***
 
