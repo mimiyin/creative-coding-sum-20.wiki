@@ -17,6 +17,10 @@
 ***
 
 # Week 1-1: Variables
+   * RESOURCES FROM CLASS:
+      * [The Cube Clock](http://www.florianjenett.de/one-perfect-cube/)
+      * [Josef Albers](https://www.google.com/search?q=josef+albers&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjZ4uKZqtzqAhXFgnIEHWaIAj4Q_AUoAXoECB8QAw&biw=1354&bih=974) | [Color Theory in Code](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+      * [Dwarf Fortress](https://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html)
    * DO:
       * [Complete this worksheet](https://docs.google.com/document/d/1qbB-Ai493kMz0Kvf7PHYthlmHWKNKgzog8RS_XkuYDo/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet.
    * WATCH AND READ
