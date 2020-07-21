@@ -12,6 +12,7 @@
 * Crazy Person -- [blog post](url to blog), [crazy person](https://editor.p5js.org/haydencarey/sketches/Cust8cpBj) -- This is my portrait of a crazy person.
 * Monika Lin -- [blog post](url to blog), [mlin](https://editor.p5js.org/Moninika/present/ABUy4ZFnn)
 * Benoit Belsot -- [blog post](url to blog), [Solar Opposite](https://editor.p5js.org/bb3243/sketches/g7euaQ6fC)
+* Po-Wen Shih -- [blog post](url to blog), [Self Portrait](https://editor.p5js.org/Powenshih/present/LoM_hvDHG)
 ***
 
 # Week 1-1: Variables due Wed 7/22
