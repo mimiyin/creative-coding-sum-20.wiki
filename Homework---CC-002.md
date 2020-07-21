@@ -21,6 +21,7 @@
 * Jay Mollica -- [jolly jolly](https://editor.p5js.org/jaymollica/present/GqTlGlRgB)
 * Chris Wray -- [Your Face Goes "Here"](https://editor.p5js.org/cw3467/sketches/7juM9Q_4-)
 * Teddy Guo -- [Cyber Troll](https://editor.p5js.org/Teddy-Guo/sketches/R88jmd63Y)
+* Nicoleta Helén -- [Portraitish](https://editor.p5js.org/wonderlexicon/sketches/Z5AZYPWH1)
 # Week 1-1: Variables due Wed 7/22
    * RESOURCES FROM CLASS
       * [Miro Board](https://miro.com/app/board/o9J_koncQdM=/)
