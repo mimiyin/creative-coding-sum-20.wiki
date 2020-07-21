@@ -13,7 +13,7 @@
 * Monika Lin -- [blog post](url to blog), [mlin](https://editor.p5js.org/Moninika/present/ABUy4ZFnn)
 * Benoit Belsot -- [blog post](url to blog), [Solar Opposite](https://editor.p5js.org/bb3243/sketches/g7euaQ6fC)
 * Po-Wen Shih -- [blog post](url to blog), [Self Portrait](https://editor.p5js.org/Powenshih/sketches/LoM_hvDHG)
-* Li Shu -- [blog post](url to blog), [ping pong]（https://editor.p5js.org/ss-cmd/sketches/l0XMEYU1g）
+* Li Shu -- [blog post](url to blog), [ping pong]（https://editor.p5js.org/ss-cmd/present/l0XMEYU1g）
 ***
 
 # Week 1-1: Variables due Wed 7/22
