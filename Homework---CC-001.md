@@ -23,7 +23,6 @@
 * Jay Mollica -- [Jolly Jolly](https://editor.p5js.org/jaymollica/full/GqTlGlRgB)
 * Kelsie Smith -- [Kelsie Self-Portrait] (https://editor.p5js.org/kelsie.smith67/sketches/-tdGB3OhZ)
 * Steven Doughty -- [Summer Cup](https://editor.p5js.org/Doughty-SJ/sketches/EN7MI_tRj)
-* Po-Wen Shih -- [Self Portrait](https://editor.p5js.org/Powenshih/sketches/LoM_hvDHG)
 * Yingluo Yu -- [Sheep] https://editor.p5js.org/fishyuyingluo5/sketches/QVvgM6PSL
 ***
 
