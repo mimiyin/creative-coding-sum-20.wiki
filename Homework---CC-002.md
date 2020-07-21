@@ -10,6 +10,7 @@
 ### Post Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Crazy Person -- [blog post](url to blog), [crazy person](https://editor.p5js.org/haydencarey/sketches/Cust8cpBj) -- This is my portrait of a crazy person.
+* Monika Lin -- [blog post](url to blog), [mlin](https://editor.p5js.org/Moninika/present/ABUy4ZFnn)
 ***
 
 # Week 1-1: Variables
@@ -20,4 +21,3 @@
       * If you prefer books, Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
    * ASK
       * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions.
-
