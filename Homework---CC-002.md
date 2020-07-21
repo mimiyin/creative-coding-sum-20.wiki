@@ -15,7 +15,7 @@
 * Po-Wen Shih -- [blog post](url to blog), [Self Portrait](https://editor.p5js.org/Powenshih/sketches/LoM_hvDHG)
 * Li Shu -- [blog post](url to blog), [ping pong](https://editor.p5js.org/ss-cmd/sketches/l0XMEYU1g)
 * Parisa Shemshaki -- [Silly monster](https://editor.p5js.org/parisashem/sketches/KbeBJViqR) 
-* Yiru Lu -- [blog post](url to blog), [Gallery with Shapes & Light](https://editor.p5js.org/Yiru/present/-okMczvUv)
+* Yiru Lu -- [Gallery with Shapes & Light](https://editor.p5js.org/Yiru/sketches/-okMczvUv)
 ***
 
 # Week 1-1: Variables due Wed 7/22
