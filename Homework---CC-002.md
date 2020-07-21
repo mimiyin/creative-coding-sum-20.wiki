@@ -9,7 +9,7 @@
 
 ### Post Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-
+* Crazy Person -- [blog post](url to blog), [zoog](https://editor.p5js.org/haydencarey/sketches/Cust8cpBj) -- This is my portrait of a crazy person.
 ***
 
 # Week 1-1: Variables
