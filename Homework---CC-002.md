@@ -15,6 +15,10 @@
 ***
 
 # Week 1-1: Variables
+   * RESOURCES FROM CLASS
+      * [Miro Board](https://miro.com/app/board/o9J_koncQdM=/)
+      * [The Cube Clock](http://www.florianjenett.de/one-perfect-cube/)
+      * [Josef Albers](https://www.google.com/search?q=josef+albers&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjZ4uKZqtzqAhXFgnIEHWaIAj4Q_AUoAXoECB8QAw&biw=1354&bih=974) | [Color Theory in Code](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
    * DO:
       * [Complete this worksheet](https://docs.google.com/document/d/1C8ECFKk0R2iGOpLebjp4hT3Xt572xzYbF6CVBWNZG4c/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet.
    * WATCH AND READ
