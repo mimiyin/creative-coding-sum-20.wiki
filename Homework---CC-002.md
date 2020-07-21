@@ -14,7 +14,7 @@
 * Benoit Belsot -- [blog post](url to blog), [Solar Opposite](https://editor.p5js.org/bb3243/sketches/g7euaQ6fC)
 ***
 
-# Week 1-1: Variables
+# Week 1-1: Variables due Wed Jul 22
    * RESOURCES FROM CLASS
       * [Miro Board](https://miro.com/app/board/o9J_koncQdM=/)
       * [The Cube Clock](http://www.florianjenett.de/one-perfect-cube/)
