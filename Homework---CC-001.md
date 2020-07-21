@@ -47,19 +47,19 @@
 # Week 1-2: Due Monday Jul 27
 
 * LINKS FROM CLASS:
-   * [Variables](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/02_animation.md)
+   * [Variables](https://github.com/mimiyin/creative-coding-sum-20/blob/master/weeks/01_animation.md)
    * [Rectangle with Lines](https://editor.p5js.org/icm4.0/sketches/y8Rz9lriQ)
    * [Start to Bouncing Ball](https://editor.p5js.org/mimi/sketches/7Jxl6lJOn)
 
 * TEST YOURSELF: 
-[Worksheet](https://docs.google.com/document/d/1mShOf99VIdJJ8g4fXuQZWAlDoPI7N8Rvd1vHjtlesmA/edit?usp=sharing) Post a url to your answers on the Google Doc.
+[Worksheet](https://docs.google.com/document/d/1ADMta3loEfm41rXEcSmFGuOwJ9r1YI5Nf26Mtxk6B4U/edit?usp=sharing) Post a url to your answers on the Google Doc.
 
 * DO: 
 Create a sketch that includes (all of these):
   * One element controlled by the mouse.
   * One element that changes over time, independently of the mouse.
   * One element that is different every time you run the sketch.
-  * e.g. Try refactoring your Week 1 HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
+  * e.g. Try refactoring your Pre-work HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
   * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
   * Or do something completely different!
 
