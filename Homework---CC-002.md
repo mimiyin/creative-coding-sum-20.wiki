@@ -12,7 +12,7 @@
 * Crazy Person -- [blog post](url to blog), [crazy person](https://editor.p5js.org/haydencarey/sketches/Cust8cpBj) -- This is my portrait of a crazy person.
 * Monika Lin -- [blog post](url to blog), [mlin](https://editor.p5js.org/Moninika/sketches/ABUy4ZFnn)
 * Benoit Belsot -- [blog post](url to blog), [Solar Opposite](https://editor.p5js.org/bb3243/sketches/g7euaQ6fC)
-* Po-Wen Shih -- [blog post](url to blog), [Self Portrait](https://editor.p5js.org/Powenshih/sketches/7MQkYrZCh) -- lost my previous self portrait...
+* Po-Wen Shih -- [blog post](url to blog), [Self Portrait](https://editor.p5js.org/Powenshih/sketches/dRDNRQep6) -- lost my previous self portrait... this is a new one!
 * Li Shu -- [blog post](url to blog), [ping pong](https://editor.p5js.org/ss-cmd/sketches/l0XMEYU1g)
 * Parisa Shemshaki -- [Silly monster](https://editor.p5js.org/parisashem/sketches/KbeBJViqR) 
 * Yiru Lu -- [Gallery with Shapes & Light](https://editor.p5js.org/Yiru/sketches/-okMczvUv)
