@@ -32,4 +32,4 @@
       * Watch [Videos 1.5 - 1.6, 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~45 minutes) 
       * If reading is helpful, you can also take a look at Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
    * ASK
-      * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions.
+      * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
