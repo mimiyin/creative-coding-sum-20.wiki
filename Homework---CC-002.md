@@ -14,6 +14,7 @@
 * Benoit Belsot -- [blog post](url to blog), [Solar Opposite](https://editor.p5js.org/bb3243/sketches/g7euaQ6fC)
 * Po-Wen Shih -- [blog post](url to blog), [Self Portrait](https://editor.p5js.org/Powenshih/sketches/LoM_hvDHG)
 * Li Shu -- [blog post](url to blog), [ping pong](https://editor.p5js.org/ss-cmd/sketches/l0XMEYU1g)
+* Parisa Shemshaki -- [Silly monster](https://editor.p5js.org/parisashem/sketches/KbeBJViqR) 
 ***
 
 # Week 1-1: Variables due Wed 7/22
