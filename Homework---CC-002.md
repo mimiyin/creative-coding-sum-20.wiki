@@ -11,6 +11,7 @@
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Crazy Person -- [blog post](url to blog), [crazy person](https://editor.p5js.org/haydencarey/sketches/Cust8cpBj) -- This is my portrait of a crazy person.
 * Monika Lin -- [blog post](url to blog), [mlin](https://editor.p5js.org/Moninika/present/ABUy4ZFnn)
+* Benoit Belsot -- [blog post](url to blog), [Solar Opposite](https://editor.p5js.org/bb3243/sketches/g7euaQ6fC)
 ***
 
 # Week 1-1: Variables
