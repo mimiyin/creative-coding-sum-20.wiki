@@ -20,6 +20,7 @@
 * Adam Colestock -- [Opsies](https://editor.p5js.org/bits_and_pieces/sketches/DL-FYeXizw)
 * George Faya --- [city nightscape] (https://editor.p5js.org/n1n0brav0/sketches/GcXfqEOQu)
 * Dorian Janezic -- [angry T] (https://editor.p5js.org/dtj5179/sketches/hIlXvEyFg)
+* Jay Mollica -- [Jolly Jolly] (https://editor.p5js.org/jaymollica/full/GqTlGlRgB)
 ***
 
 # Week 1-1: Variables Due Wed 7/22
