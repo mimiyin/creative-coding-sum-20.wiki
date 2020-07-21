@@ -9,7 +9,7 @@
 
 ### Post Your Homework
 * Boaty McBoatface -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Hayden Carey -- [blog post](url to blog), [crazy person](https://editor.p5js.org/haydencarey/sketches/Cust8cpBj)[Anger from Inside Out](https://editor.p5js.org/haydencarey/sketches/WsoT58daN) -- 
+* Hayden Carey -- [blog post](url to blog), [Crazy Person](https://editor.p5js.org/haydencarey/sketches/Cust8cpBj) [Anger from Inside Out](https://editor.p5js.org/haydencarey/sketches/WsoT58daN) -- 
 * Monika Lin -- [blog post](url to blog), [mlin](https://editor.p5js.org/Moninika/sketches/ABUy4ZFnn)
 * Benoit Belsot -- [blog post](url to blog), [Solar Opposite](https://editor.p5js.org/bb3243/sketches/g7euaQ6fC)
 * Po-Wen Shih -- [blog post](url to blog), [Self Portrait](https://editor.p5js.org/Powenshih/sketches/dRDNRQep6) -- lost my previous self portrait... this is a new one!
