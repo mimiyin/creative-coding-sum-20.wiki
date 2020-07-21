@@ -16,6 +16,7 @@
 * Li Shu -- [blog post](url to blog), [ping pong](https://editor.p5js.org/ss-cmd/sketches/l0XMEYU1g)
 * Parisa Shemshaki -- [Silly monster](https://editor.p5js.org/parisashem/sketches/KbeBJViqR) 
 * Yiru Lu -- [Gallery with Shapes & Light](https://editor.p5js.org/Yiru/sketches/-okMczvUv)
+* Yiqi Wang -- [blog post](url to blog), [one ear alien cat] (https://editor.p5js.org/yw4853/sketches/BNFdER1CD)
 ***
 
 # Week 1-1: Variables due Wed 7/22
