@@ -21,6 +21,7 @@
 * George Faya --- [city nightscape] (https://editor.p5js.org/n1n0brav0/sketches/GcXfqEOQu)
 * Dorian Janezic -- [angry T] (https://editor.p5js.org/dtj5179/sketches/hIlXvEyFg)
 * Jay Mollica -- [Jolly Jolly](https://editor.p5js.org/jaymollica/full/GqTlGlRgB)
+* Kelsie Smith -- [Kelsie Self-Portrait] (https://editor.p5js.org/kelsie.smith67/sketches/-tdGB3OhZ)
 ***
 
 # Week 1-1: Variables Due Wed 7/22
