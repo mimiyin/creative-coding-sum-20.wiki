@@ -19,6 +19,7 @@
 * Yiqi Wang -- [blog post](url to blog), [one ear alien cat](https://editor.p5js.org/yw4853/sketches/BNFdER1CD)
 * Wenye Xie --[blog post](url to blog),[self Portrait](https://editor.p5js.org/wenyexie/sketches/zwaS8H4Tf)
 * Jay Mollica -- [jolly jolly](https://editor.p5js.org/jaymollica/present/GqTlGlRgB)
+* Chris Wray -- [Your Face Goes "Here"](https://editor.p5js.org/cw3467/sketches/7juM9Q_4-)
 
 # Week 1-1: Variables due Wed 7/22
    * RESOURCES FROM CLASS
