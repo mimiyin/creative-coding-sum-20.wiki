@@ -24,6 +24,7 @@
 * Nicoleta Helén -- [Portraitish](https://editor.p5js.org/wonderlexicon/sketches/Z5AZYPWH1)
 * Liu Siyan--[self-portrait](https://editor.p5js.org/sl8092/sketches/MbfIXXQVt)
 * Juju Myers -- [me](https://editor.p5js.org/jam1439/sketches/7q3p5THo2)
+* Hongyi Zhang -- [blog post](url to blog),[self Portrait](hhttps://editor.p5js.org/Hongyi_Zhang/sketches/rQ23L2Y5U)
 
 # Week 1-1: Variables due Wed 7/22
    * RESOURCES FROM CLASS
