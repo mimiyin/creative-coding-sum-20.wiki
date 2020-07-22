@@ -36,7 +36,6 @@
 * Adam Colestock -- [Opsies](https://editor.p5js.org/adamcolestock/sketches/DL-FYeXizw)
 * George Faya --- [city nightscape] (https://editor.p5js.org/n1n0brav0/sketches/GcXfqEOQu)
 * Dorian Janezic -- [angry T] (https://editor.p5js.org/dtj5179/sketches/hIlXvEyFg)
-* Jay Mollica -- [blog post](https://www.jaymollica.com/jolly-jolly/), [Jolly Jolly](https://editor.p5js.org/jaymollica/sketches/GqTlGlRgB)
 * Kelsie Smith -- [Kelsie Self-Portrait] (https://editor.p5js.org/kelsie.smith67/sketches/-tdGB3OhZ)
 * Steven Doughty -- [Summer Cup](https://editor.p5js.org/Doughty-SJ/sketches/EN7MI_tRj)
 * Yingluo Yu -- [Sheep] https://editor.p5js.org/fishyuyingluo5/sketches/QVvgM6PSL
