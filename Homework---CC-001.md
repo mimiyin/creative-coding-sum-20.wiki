@@ -1,4 +1,4 @@
-# Week 1-2: Due Monday Jul 27
+# Week 1-2: Due Monday Jul 27 8AM
 
 * FROM CLASS:
    * [Miro Board](https://miro.com/app/board/o9J_kotB1e4=/)
