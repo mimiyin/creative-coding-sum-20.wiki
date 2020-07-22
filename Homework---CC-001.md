@@ -31,7 +31,7 @@ Create a sketch that includes (all of these):
       * Getting Started with p5 Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
    
 * ASK
-   * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions.[Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
 
 
 #### Homework Links | Please post link to code.
