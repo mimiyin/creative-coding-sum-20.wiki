@@ -18,7 +18,7 @@
 * Yiru Lu -- [Gallery with Shapes & Light](https://editor.p5js.org/Yiru/sketches/-okMczvUv)
 * Yiqi Wang -- [blog post](url to blog), [one ear alien cat](https://editor.p5js.org/yw4853/sketches/BNFdER1CD)
 * Wenye Xie --[blog post](url to blog),[self Portrait](https://editor.p5js.org/wenyexie/sketches/zwaS8H4Tf)
-* Jay Mollica -- [jolly jolly](https://editor.p5js.org/jaymollica/present/GqTlGlRgB)
+* Jay Mollica -- [blog post](https://www.jaymollica.com/jolly-jolly/), [Jolly Jolly](https://editor.p5js.org/jaymollica/sketches/GqTlGlRgB)
 * Chris Wray -- [Your Face Goes "Here"](https://editor.p5js.org/cw3467/sketches/7juM9Q_4-)
 * Teddy Guo -- [Cyber Troll](https://editor.p5js.org/Teddy-Guo/sketches/R88jmd63Y)
 * Nicoleta Helén -- [Portraitish](https://editor.p5js.org/wonderlexicon/sketches/Z5AZYPWH1)
