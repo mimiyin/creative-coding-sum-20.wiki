@@ -1,3 +1,54 @@
+# Week 1-2: Due Monday Jul 27 8AM
+
+* FROM CLASS:
+   * [Miro Board](https://miro.com/app/board/o9J_kowusIU=/)
+   * [Rectangle as Lines](https://editor.p5js.org/icm4.0/sketches/GztgPFbib)
+
+* TEST YOURSELF: 
+[Worksheet](https://docs.google.com/document/d/1hzkNi1FYNAIOctVeMbmtkVDPQ1_vQWCpUaFlwIaoAPs/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
+* DO: 
+Create a sketch that includes (all of these):
+  * One element controlled by the mouse.
+  * One element that changes over time, independently of the mouse.
+  * One element that is different every time you run the sketch.
+  * e.g. Try refactoring your Pre-work HW by removing all the hard-coded numbers except for createCanvas(). Have some of the elements follow the mouse. Have some move independently. Have some move at random. 
+  * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
+  * Or do something completely different!
+
+* WATCH, READ, RUN CODE:
+   * Conditionals
+      * map() and random() [2.4, 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) ~30 mins
+      * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js) ~1 hour
+      * Getting Started with p5: Chapters 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+   * Go further with Transformations (Optional)
+      * [Video Tutorials](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/02_animation.md#tutorials-transformations)
+      * Getting Started with p5 Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
+   
+* ASK
+   * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+
+#### Homework Links | Please post link to code.
+   * Boaty McBoatface -- [blog post](https://www.sydneymeyers.works/computational-media), [zoog](http://alpha.editor.p5js.org/sketches/Hywk0Ews) -- any other comments 
+
+*** 
+
+# Week 1-1: Variables due Wed 7/22
+   * RESOURCES FROM CLASS
+      * [Miro Board](https://miro.com/app/board/o9J_koncQdM=/)
+      * [The Cube Clock](http://www.florianjenett.de/one-perfect-cube/)
+      * [Josef Albers](https://www.google.com/search?q=josef+albers&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjZ4uKZqtzqAhXFgnIEHWaIAj4Q_AUoAXoECB8QAw&biw=1354&bih=974) | [Color Theory in Code](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
+   * DO:
+      * [Complete this worksheet](https://docs.google.com/document/d/1C8ECFKk0R2iGOpLebjp4hT3Xt572xzYbF6CVBWNZG4c/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet.
+   * WATCH AND READ
+      * Watch [Videos 1.5 - 1.6, 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~45 minutes) 
+      * If reading is helpful, you can also take a look at Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+   * ASK
+      * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+***
+
 # Week 0: Pre-Work
    * SET UP:
       * Log in to the [p5 web editor](https://editor.p5js.org/).
@@ -25,16 +76,3 @@
 * Liu Siyan--[self-portrait](https://editor.p5js.org/sl8092/sketches/MbfIXXQVt)
 * Juju Myers -- [me](https://editor.p5js.org/jam1439/sketches/7q3p5THo2)
 * Hongyi Zhang -- [blog post](url to blog),[self Portrait](https://editor.p5js.org/Hongyi_Zhang/sketches/rQ23L2Y5U)
-
-# Week 1-1: Variables due Wed 7/22
-   * RESOURCES FROM CLASS
-      * [Miro Board](https://miro.com/app/board/o9J_koncQdM=/)
-      * [The Cube Clock](http://www.florianjenett.de/one-perfect-cube/)
-      * [Josef Albers](https://www.google.com/search?q=josef+albers&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjZ4uKZqtzqAhXFgnIEHWaIAj4Q_AUoAXoECB8QAw&biw=1354&bih=974) | [Color Theory in Code](https://github.com/ITPNYU/ICM-2019-Media/blob/master/weeks/02_pixels.md#examples-for-computational-color)
-   * DO:
-      * [Complete this worksheet](https://docs.google.com/document/d/1C8ECFKk0R2iGOpLebjp4hT3Xt572xzYbF6CVBWNZG4c/edit?usp=sharing). You must be logged in with your NYU account to access the worksheet.
-   * WATCH AND READ
-      * Watch [Videos 1.5 - 1.6, 2.1 - 2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~45 minutes) 
-      * If reading is helpful, you can also take a look at Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
-   * ASK
-      * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
