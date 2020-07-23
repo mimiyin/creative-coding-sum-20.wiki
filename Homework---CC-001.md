@@ -4,11 +4,6 @@
    * [Miro Board](https://miro.com/app/board/o9J_kotB1e4=/)
    * [Rectangle as Lines](https://editor.p5js.org/icm4.0/sketches/GztgPFbib)
 
-* LINKS FROM CLASS:
-   * [Variables](https://github.com/mimiyin/creative-coding-sum-20/blob/master/weeks/01_animation.md)
-   * [Rectangle with Lines](https://editor.p5js.org/icm4.0/sketches/y8Rz9lriQ)
-   * [Start to Bouncing Ball](https://editor.p5js.org/mimi/sketches/7Jxl6lJOn)
-
 * TEST YOURSELF: 
 [Worksheet](https://docs.google.com/document/d/1ADMta3loEfm41rXEcSmFGuOwJ9r1YI5Nf26Mtxk6B4U/edit?usp=sharing) Post a url to your answers on the Google Doc.
 
