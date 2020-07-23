@@ -2,6 +2,7 @@
 
 * FROM CLASS:
    * [Miro Board](https://miro.com/app/board/o9J_kowusIU=/)
+   * [Moving a Point](https://editor.p5js.org/icm4.0/sketches/1fjU1wVXu)
    * [Rectangle as Lines](https://editor.p5js.org/icm4.0/sketches/GztgPFbib)
 
 * TEST YOURSELF: 
