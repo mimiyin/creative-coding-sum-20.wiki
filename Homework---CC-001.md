@@ -32,6 +32,7 @@ Create a sketch that includes (all of these):
 
 #### Homework Links | Please post link to code.
    * Boaty McBoatface -- [blog post](https://www.sydneymeyers.works/computational-media), [zoog](http://alpha.editor.p5js.org/sketches/Hywk0Ews) -- any other comments 
+   * Sakar Pudasaini -- [blog post] (https://wp.nyu.edu/sakarp/cc12/), [P5 code] (https://editor.p5js.org/P54Yeti/sketches/AZYU94PE1) 
 
 ***
 
