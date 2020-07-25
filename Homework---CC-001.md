@@ -34,6 +34,8 @@ Create a sketch that includes (all of these):
    * Boaty McBoatface -- [blog post](https://www.sydneymeyers.works/computational-media), [zoog](http://alpha.editor.p5js.org/sketches/Hywk0Ews) -- any other comments 
    * Sakar Pudasaini -- [blog post](https://wp.nyu.edu/sakarp/cc12/), [P5 code](https://editor.p5js.org/P54Yeti/sketches/AZYU94PE1) 
    * Daniel Park -- [Homework Exercise](https://editor.p5js.org/dp3157/sketches/sbF3nO4aQ)
+   * Michael Morran -- [sketch pt. 2](https://editor.p5js.org/mikemorran/sketches/Rj7SH7KG3)
+
 
 ***
 
