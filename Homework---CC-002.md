@@ -33,6 +33,7 @@ Create a sketch that includes (all of these):
 #### Homework Links | Please post link to code.
    * Boaty McBoatface -- [blog post](https://www.sydneymeyers.works/computational-media), [zoog](http://alpha.editor.p5js.org/sketches/Hywk0Ews) -- any other comments 
    * Jay Mollica -- [blog post](https://www.jaymollica.com/red-dot-pulses/), [Red Dot Pulses](https://editor.p5js.org/jaymollica/sketches/RSmhM_pbf) -- any other comments 
+   * Benoit Belsot -- [Week 1-2](https://editor.p5js.org/bb3243/sketches/7Wmczzw4W) -- any other comments 
 
 *** 
 
