@@ -36,6 +36,7 @@ Create a sketch that includes (all of these):
    * Daniel Park -- [Homework Exercise](https://editor.p5js.org/dp3157/sketches/sbF3nO4aQ)
    * Michael Morran -- [sketch pt. 2](https://editor.p5js.org/mikemorran/sketches/Rj7SH7KG3)
    * Helen Wu -- [blog post](https://wp.nyu.edu/nyushanghai-chenyuan_wu/creative-coding-homework-week-1-2-july-26/),[P5 code](https://editor.p5js.org/HelenWu/sketches/sbTWyLVKE)
+   * Enrique García -- [HW exercise](https://editor.p5js.org/egarciaa/sketches/Bf74XCQMi)
 
 
 ***
