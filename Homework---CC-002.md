@@ -35,7 +35,8 @@ Create a sketch that includes (all of these):
    * Jay Mollica -- [blog post](https://www.jaymollica.com/red-dot-pulses/), [Red Dot Pulses](https://editor.p5js.org/jaymollica/sketches/RSmhM_pbf) -- any other comments 
    * Benoit Belsot -- [Week 1-2](https://editor.p5js.org/bb3243/sketches/7Wmczzw4W) -- any other comments 
    * Adam Colestock -- [Pixel Painting](https://editor.p5js.org/adamcolestock/sketches/QLK9QzVoi) -- any other comments 
-
+   * Li SHU-- [Week 1-2][PING PONG2]https://editor.p5js.org/ss-cmd/sketches/l0XMEYU1g-- any other comments 
+ 
 *** 
 
 # Week 1-1: Variables due Wed 7/22
