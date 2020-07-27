@@ -45,6 +45,7 @@ Create a sketch that includes (all of these):
    * Adam Colestock -- [Pixel Painting](https://editor.p5js.org/adamcolestock/sketches/QLK9QzVoi) -- any other comments 
    * Steven Doughty -- [Chaos Tree](https://editor.p5js.org/Doughty-SJ/sketches/WikheBgyc)
    * Dorian Janezic -- [week 1-2] (https://editor.p5js.org/dtj5179/full/nGgOsT00D), (https://editor.p5js.org/dtj5179/full/BE4aKw1MY) -- any other comments
+* Maria Maciak - https://editor.p5js.org/maria_maciak_/sketches/4qorL9Hla
 
 
 
@@ -93,7 +94,7 @@ Create a sketch that includes (all of these):
 * Yingluo Yu -- [Sheep] https://editor.p5js.org/fishyuyingluo5/sketches/QVvgM6PSL
 * Sakar Pudasaini -- [Spike Head] (https://editor.p5js.org/P54Yeti/sketches/V9KNJ5Z-p)
 * Hayden Carey -- [Crazy Person] (https://editor.p5js.org/haydencarey/sketches/Cust8cpBj) [Anger] (https://editor.p5js.org/haydencarey/sketches/WsoT58daN)
-* Maria Maciak - https://editor.p5js.org/maria_maciak_/sketches/4qorL9Hla
+
 
 
 ***
