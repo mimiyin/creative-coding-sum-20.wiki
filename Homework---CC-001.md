@@ -93,6 +93,8 @@ Create a sketch that includes (all of these):
 * Yingluo Yu -- [Sheep] https://editor.p5js.org/fishyuyingluo5/sketches/QVvgM6PSL
 * Sakar Pudasaini -- [Spike Head] (https://editor.p5js.org/P54Yeti/sketches/V9KNJ5Z-p)
 * Hayden Carey -- [Crazy Person] (https://editor.p5js.org/haydencarey/sketches/Cust8cpBj) [Anger] (https://editor.p5js.org/haydencarey/sketches/WsoT58daN)
+* Maria Maciak - https://editor.p5js.org/maria_maciak_/sketches/4qorL9Hla
+
 ***
 
 
