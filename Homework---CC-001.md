@@ -42,6 +42,8 @@ Create a sketch that includes (all of these):
    * Haoqi Xia -- [HW2](https://editor.p5js.org/xhq4300966/sketches/PIJHL6uFvB)
    * Kelsie Smith -- (https://editor.p5js.org/kelsie.smith67/sketches/4iI3Uhw_7)
    * Yingluo Yu -- https://editor.p5js.org/fishyuyingluo5/sketches/7FEyStkkx
+   * Adam Colestock -- [Pixel Painting](https://editor.p5js.org/adamcolestock/sketches/QLK9QzVoi) -- any other comments 
+
 
 
 ***
