@@ -44,6 +44,8 @@ Create a sketch that includes (all of these):
    * Yiqi Wang -- [Week 1-2](https://editor.p5js.org/yw4853/sketches/BNFdER1CD)
    * Wenye Xie -- [Week 1-2](https://editor.p5js.org/wx2011/sketches/2ovpfn4KZ)
    * Hayden Carey -- [Week 1-2](https://editor.p5js.org/haydencarey/sketches/DMW627Ogw)
+   * Chris Wray -- [Week 1-2](https://editor.p5js.org/cw3467/sketches/WIoSl7yeG)
+
 
 
  
