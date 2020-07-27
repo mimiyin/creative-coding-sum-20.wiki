@@ -83,4 +83,4 @@ Create a sketch that includes (all of these):
 * Liu Siyan--[self-portrait](https://editor.p5js.org/sl8092/sketches/MbfIXXQVt)
 * Juju Myers -- [me](https://editor.p5js.org/jam1439/sketches/7q3p5THo2)
 * Hongyi Zhang -- [blog post](url to blog),[self Portrait](https://editor.p5js.org/Hongyi_Zhang/sketches/rQ23L2Y5U)
-*Wenye Xie[blog post] https://editor.p5js.org/wx2011/sketches/2ovpfn4KZ
+*Wenye Xie[blog post] (url to blog),（https://editor.p5js.org/wx2011/sketches/2ovpfn4KZ）
