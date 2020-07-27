@@ -40,7 +40,7 @@ Create a sketch that includes (all of these):
    * Christina L -- [HW exercise](https://editor.p5js.org/christinalan/sketches/40fqzOLEV)
    * George Faya - [blog post](https://wp.nyu.edu/tischschoolofthearts-fayaworks/creative-coding-class-2-assignment/), [p5 code sketch](https://editor.p5js.org/n1n0brav0/sketches/4Ge2tXTUG)
    * Haoqi Xia -- [HW2](https://editor.p5js.org/xhq4300966/sketches/PIJHL6uFvB)
-   *Kelsie Smith -- (https://editor.p5js.org/kelsie.smith67/sketches/4iI3Uhw_7)
+   * Kelsie Smith -- (https://editor.p5js.org/kelsie.smith67/sketches/4iI3Uhw_7)
 
 
 ***
