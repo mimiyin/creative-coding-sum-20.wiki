@@ -42,6 +42,8 @@ Create a sketch that includes (all of these):
    * Monika Lin -- [Week 1-2](https://editor.p5js.org/Moninika/sketches/cAkx5YagI)
    * Yiru Lu -- [Week 1-2](https://editor.p5js.org/Yiru/sketches/pip0swmvZ)
    * Yiqi Wang -- [Week 1-2](https://editor.p5js.org/yw4853/sketches/BNFdER1CD)
+   * Wenye Xie-- [Week 1-2]（https://editor.p5js.org/wx2011/sketches/2ovpfn4KZ） 
+
 
  
 *** 
