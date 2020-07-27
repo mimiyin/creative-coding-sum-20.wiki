@@ -1,3 +1,11 @@
+# Week 2-1: Due Monday Aug 3 8AM
+* FROM CLASS:
+   * [Miro Board](https://miro.com/app/board/o9J_ko9Hl8A=/)
+   * [Almost-Solution to Separating Speed and Direction](https://editor.p5js.org/icm4.0/sketches/3DzAa7f3G)
+   * [Response Rectangle That Eases Towards The Mouse](https://editor.p5js.org/icm4.0/sketches/EujNUYbAs)
+* TEST YOURSELF: 
+[Worksheet](https://docs.google.com/document/d/1esQwmfbemqH-R_17y6kTJymzMZGAoISEpYALkWSdfpk/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
 # Week 1-2: Due Monday Jul 27 8AM
 
 * FROM CLASS:
