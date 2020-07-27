@@ -38,6 +38,7 @@ Create a sketch that includes (all of these):
    * Helen Wu -- [blog post](https://wp.nyu.edu/nyushanghai-chenyuan_wu/creative-coding-homework-week-1-2-july-26/),[P5 code](https://editor.p5js.org/HelenWu/sketches/sbTWyLVKE)
    * Enrique García -- [HW exercise](https://editor.p5js.org/egarciaa/sketches/Bf74XCQMi)
    * Christina L -- [HW exercise](https://editor.p5js.org/christinalan/sketches/40fqzOLEV)
+   * George Faya - [blog post](https://wp.nyu.edu/tischschoolofthearts-fayaworks/creative-coding-class-2-assignment/)[p5 code sketch](https://editor.p5js.org/n1n0brav0/sketches/4Ge2tXTUG)
 
 
 ***
