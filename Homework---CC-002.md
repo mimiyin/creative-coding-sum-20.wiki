@@ -37,7 +37,7 @@ Create a sketch that includes (all of these):
    * Adam Colestock -- [Pixel Painting](https://editor.p5js.org/adamcolestock/sketches/QLK9QzVoi) -- any other comments 
    * Li SHU-- [Week 1-2][PING PONG2]https://editor.p5js.org/ss-cmd/sketches/l0XMEYU1g-- any other comments 
    * Dorian Janezic -- [week 1-2] (https://editor.p5js.org/dtj5179/full/nGgOsT00D), (https://editor.p5js.org/dtj5179/full/BE4aKw1MY) -- any other comments
-   * Po-Wen Shih -- (https://editor.p5js.org/Powenshih/sketches/i__OMEz_g) , [Red Dot Pulses]
+   * Po-Wen Shih -- [HW wk1-2](https://editor.p5js.org/Powenshih/sketches/i__OMEz_g)
  
 *** 
 
