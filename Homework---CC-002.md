@@ -36,7 +36,6 @@ Create a sketch that includes (all of these):
    * Benoit Belsot -- [Week 1-2](https://editor.p5js.org/bb3243/sketches/7Wmczzw4W) -- any other comments 
    * Adam Colestock -- [Pixel Painting](https://editor.p5js.org/adamcolestock/sketches/QLK9QzVoi) -- any other comments 
    * Li SHU-- [Week 1-2](https://editor.p5js.org/ss-cmd/sketches/qvhfE7h1E)-- lost my previous sketches... 
-   * Dorian Janezic -- [week 1-2] (https://editor.p5js.org/dtj5179/full/nGgOsT00D), (https://editor.p5js.org/dtj5179/full/BE4aKw1MY) -- any other comments
    * Po-Wen Shih -- [Wk1-2](https://editor.p5js.org/Powenshih/sketches/i__OMEz_g)
    * Parisa Shemshaki -- [Week 1-2](https://editor.p5js.org/parisashem/sketches/CiCbbsK4R)
    * Liu Siyan-- [Week 1-2](https://editor.p5js.org/sl8092/sketches/MbfIXXQVt)
