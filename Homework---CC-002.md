@@ -40,6 +40,7 @@ Create a sketch that includes (all of these):
    * Parisa Shemshaki -- [Week 1-2](https://editor.p5js.org/parisashem/sketches/CiCbbsK4R)
    * Liu Siyan-- [Week 1-2](https://editor.p5js.org/sl8092/sketches/MbfIXXQVt)
    * Monika Lin -- [Week 1-2](https://editor.p5js.org/Moninika/sketches/cAkx5YagI)
+   * Yiru Lu -- [Week 1-2](https://editor.p5js.org/Yiru/sketches/pip0swmvZ)
 
  
 *** 
