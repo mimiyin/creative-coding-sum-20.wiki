@@ -44,6 +44,7 @@ Create a sketch that includes (all of these):
    * Yingluo Yu -- https://editor.p5js.org/fishyuyingluo5/sketches/7FEyStkkx
    * Adam Colestock -- [Pixel Painting](https://editor.p5js.org/adamcolestock/sketches/QLK9QzVoi) -- any other comments 
    * Steven Doughty -- [Chaos Tree](https://editor.p5js.org/Doughty-SJ/sketches/WikheBgyc)
+   * Dorian Janezic -- [week 1-2] (https://editor.p5js.org/dtj5179/full/nGgOsT00D), (https://editor.p5js.org/dtj5179/full/BE4aKw1MY) -- any other comments
 
 
 
