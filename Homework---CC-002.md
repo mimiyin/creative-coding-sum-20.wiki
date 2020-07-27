@@ -89,3 +89,4 @@ Create a sketch that includes (all of these):
 * Hongyi Zhang -- [blog post](url to blog),[self Portrait](https://editor.p5js.org/Hongyi_Zhang/sketches/rQ23L2Y5U)
 *Wenye Xie[blog post] (url to blog),（https://editor.p5js.org/wx2011/sketches/2ovpfn4KZ）
 *Monika Lin[blog post] (url to blog), (https://github.com/mimiyin/creative-coding-sum-20.wiki.git)
+*Yiqi Wang --[blog post] (url to blog), (https://editor.p5js.org/yw4853/sketches/BNFdER1CD)
