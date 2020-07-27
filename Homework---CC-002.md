@@ -39,7 +39,7 @@ Create a sketch that includes (all of these):
    * Dorian Janezic -- [week 1-2] (https://editor.p5js.org/dtj5179/full/nGgOsT00D), (https://editor.p5js.org/dtj5179/full/BE4aKw1MY) -- any other comments
    * Po-Wen Shih -- [Wk1-2](https://editor.p5js.org/Powenshih/sketches/i__OMEz_g)
    * Parisa Shemshaki -- [Week 1-2](https://editor.p5js.org/parisashem/sketches/CiCbbsK4R)
-
+    *Liu Siyan-- [Week 1-2](https://editor.p5js.org/sl8092/sketches/MbfIXXQVt)
 
  
 *** 
