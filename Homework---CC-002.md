@@ -55,6 +55,7 @@ Create a sketch that includes (all of these):
    * Hayden Carey -- [Week 1-2](https://editor.p5js.org/haydencarey/sketches/DMW627Ogw)
    * Chris Wray -- [Week 1-2](https://editor.p5js.org/cw3467/sketches/WIoSl7yeG)
    * Nicoleta Helen -- [Week 1-2](https://editor.p5js.org/wonderlexicon/sketches/V6X4sw14e)
+   * Hongyi Zhang -- [Week 1-2](https://editor.p5js.org/Hongyi_Zhang/sketches/CfJbea6Wm)
 
 
 
