@@ -1,3 +1,13 @@
+# Week 2-1: Due Monday Aug 3 5PM
+* FROM CLASS:
+   * [Miro Board](https://miro.com/app/board/o9J_koBXTsI=/)
+   * Speed v. Dir [A: Almost-Solution](https://editor.p5js.org/icm4.0/sketches/3DzAa7f3G) | [B: Real-Solution](https://editor.p5js.org/adamcolestock/sketches/b-IoeEdu6) | [What might help you get from A to B](https://courses.lumenlearning.com/boundless-algebra/chapter/trigonometry-and-right-triangles/)
+   * [Response Rectangle That Eases Towards The Mouse](https://editor.p5js.org/icm4.0/sketches/EujNUYbAs)
+* TEST YOURSELF: 
+[Worksheet](https://docs.google.com/document/d/1bO40quOLY9qpGr0RPZW4D3Q9gu8YWoe14dhAC0luhSY/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
+***
+
 # Week 1-2: Due Monday Jul 27 5PM EST
 
 * FROM CLASS:
