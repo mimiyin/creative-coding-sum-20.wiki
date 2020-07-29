@@ -56,7 +56,7 @@ Create a sketch that includes (all of these):
    * Chris Wray -- [Week 1-2](https://editor.p5js.org/cw3467/sketches/WIoSl7yeG)
    * Nicoleta Helen -- [Week 1-2](https://editor.p5js.org/wonderlexicon/sketches/V6X4sw14e)
    * Hongyi Zhang -- [Week 1-2](https://editor.p5js.org/Hongyi_Zhang/sketches/CfJbea6Wm)
-   * Teddy Guo -- [week 1-2](https://editor.p5js.org/Teddy-Guo/sketches/el1pBAK15) [week 1-2.] (https://editor.p5js.org/Teddy-Guo/sketches/BEa5587yP)
+   * Teddy Guo -- [week 1-2](https://editor.p5js.org/Teddy-Guo/sketches/el1pBAK15) [week 1-2.](https://editor.p5js.org/Teddy-Guo/sketches/BEa5587yP)
 
 
 
