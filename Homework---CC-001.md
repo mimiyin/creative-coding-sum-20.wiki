@@ -81,7 +81,7 @@ Create a sketch that includes (all of these):
    * Dorian Janezic -- [week 1-2] (https://editor.p5js.org/dtj5179/full/nGgOsT00D), (https://editor.p5js.org/dtj5179/full/BE4aKw1MY) -- any other comments
 * Maria Maciak - https://editor.p5js.org/maria_maciak_/sketches/4qorL9Hla
 * Julia Myers - [spheres & noise] (https://editor.p5js.org/jam1439/sketches/G_BWKaxJj)
-
+* Teddy Guo -- [week 1-2]https://editor.p5js.org/Teddy-Guo/sketches/el1pBAK15
 
 
 ***
