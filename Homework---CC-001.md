@@ -83,7 +83,6 @@ Create a sketch that includes (all of these):
 * Julia Myers - [spheres & noise] (https://editor.p5js.org/jam1439/sketches/G_BWKaxJj)
 * Teddy Guo -- [week 1-2]https://editor.p5js.org/Teddy-Guo/sketches/el1pBAK15
 
-
 ***
 
 # Week 1-1: Variables Due Wed 7/22
