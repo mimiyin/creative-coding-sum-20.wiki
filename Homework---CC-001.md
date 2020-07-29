@@ -1,3 +1,27 @@
+# Week 2-2: Due Monday Aug 3, 8AM
+* FROM CLASS:
+   * [Toggling Light Switch](https://editor.p5js.org/icm4.0/sketches/UfQpKjd5K)
+   * [Bouncing Ball -- Deconstructed](https://editor.p5js.org/icm4.0/sketches/R1tyZ0SIT) | Why does it still not work?
+
+* TEST YOURSELF: 
+[Finish up the Worksheet](https://docs.google.com/document/d/1esQwmfbemqH-R_17y6kTJymzMZGAoISEpYALkWSdfpk/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
+* DO: **WORK IN PAIRS ** Work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff off of your partner's work? You can post together or break off and complete the assignment individually. 
+   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compares to interface elements we'll get for free from the browser.
+   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+
+* READ / WATCH
+   * [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+* ASK
+   * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
+***
+
 # Week 2-1: Due Monday Aug 3 8AM
 * FROM CLASS:
    * [Miro Board](https://miro.com/app/board/o9J_ko9Hl8A=/)
@@ -108,24 +132,7 @@ Create a sketch that includes (all of these):
 
 ***
 
-# Week 2-2: Due Monday Aug 3, 8AM
 
-* TEST YOURSELF: 
-[Worksheet](https://docs.google.com/document/d/1esQwmfbemqH-R_17y6kTJymzMZGAoISEpYALkWSdfpk/edit?usp=sharing) Post a url to your answers on the Google Doc.
-
-* DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  (e.g. One of you codes the input behaviors and the other one codes the output behaviors.) Can you swap sketches and riff off of your partner's work? You can post together or break off and complete the assignment individually. 
-   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compares to interface elements we'll get for free from the browser.
-   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
-
-* READ / WATCH
-   * [Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) in the learning p5.js series. | [Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   * Chapter 4.5-4.13 of [Getting Started with p5.js book](http://amzn.to/2ckixCW) | [Ebook (free with NYU Library login)](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
-
-* ASK
-   * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
- 
-#### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 
 
 
