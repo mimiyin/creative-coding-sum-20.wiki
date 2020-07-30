@@ -1,7 +1,7 @@
 # Week 2-2: Due Monday Aug 3, 5PM
 * FROM CLASS:
    * [Toggling Light Switch](https://editor.p5js.org/icm4.0/sketches/UfQpKjd5K)
-   * [Bouncing Ball -- Deconstructed](https://editor.p5js.org/icm4.0/sketches/R1tyZ0SIT) | Why does it still not work?
+   * [Bouncing Ball -- Deconstructed](https://editor.p5js.org/icm4.0/sketches/MBiw_exQ6)
 
 * TEST YOURSELF: 
 [Finish up the Worksheet](https://docs.google.com/document/d/1bO40quOLY9qpGr0RPZW4D3Q9gu8YWoe14dhAC0luhSY/edit?usp=sharing) Post a url to your answers on the Google Doc.
