@@ -1,4 +1,4 @@
-# Week 2-2: Due Monday Aug 3, 8AM
+# Week 2-2: Due Monday Aug 3, 5PM
 * FROM CLASS:
    * [Toggling Light Switch](https://editor.p5js.org/icm4.0/sketches/UfQpKjd5K)
    * [Bouncing Ball -- Deconstructed](https://editor.p5js.org/icm4.0/sketches/R1tyZ0SIT) | Why does it still not work?
