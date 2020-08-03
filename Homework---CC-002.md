@@ -24,6 +24,7 @@
 * Jay, Yiru & Benoit -- [Switch & Ball](https://editor.p5js.org/jaymollica/sketches/HE0MUCxmr)
 * Po-Wen & Monika -- [bouncing strobe light slider](https://editor.p5js.org/Moninika/sketches/4D4RVx-nD)
 * Teddy Guo & Liu Siyan -- [musical controller](https://editor.p5js.org/Teddy-Guo/sketches/ZPdLZxUDK)
+* Parisa Shemshaki -- [Simple Slider](https://editor.p5js.org/parisashem/sketches/NrcNHjsq9)
 
 ***
 
