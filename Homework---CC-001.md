@@ -25,6 +25,8 @@
    * Skyler/Maria/George/Yingluo -  [GAMEBOY] https://editor.p5js.org/skylerpierce/sketches/YgR79_HUp
    * Helen, Haoqi -- [Slide Bar](https://editor.p5js.org/HelenWu/sketches/iRpLR_dBw)
    * Christina && Adam -- [Jitter Wheel Jam](https://editor.p5js.org/adamcolestock/sketches/x6dM_smtD)
+   * Julia -- [slider shape](https://editor.p5js.org/jam1439/sketches/A8MC9hWMm)
+
 
 ***
 
