@@ -1,3 +1,7 @@
+# Week 3-1: Due Wednesday Aug 5, 8AM
+* TEST YOURSELF: 
+[Try at least Q1 of the Worksheet](https://docs.google.com/document/d/1BxK7wE56bwAI7XCdlhmG3z_aT-svPGaWGoeTjdzMxeo/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
 # Week 2-2: Due Monday Aug 3, 8AM
 * FROM CLASS:
    * [Toggling Light Switch](https://editor.p5js.org/icm4.0/sketches/UfQpKjd5K)
