@@ -22,6 +22,7 @@
 * Daniel Park & Steven Doughty – [Do you want to talk about BugSnax?](https://editor.p5js.org/dp3157/sketches/Gd5XjlH8f) – Sound should be on.
 * Hongyi Zhang && Li Shu --[Ball Game](https://editor.p5js.org/Hongyi_Zhang/sketches/BGhPDhEwW)
 * Jay, Yiru & Benoit -- [Switch & Ball](https://editor.p5js.org/jaymollica/sketches/HE0MUCxmr)
+Po-Wen & Monika -- [strobe light slider](https://editor.p5js.org/Moninika/sketches/xjoz-5fvl)
 
 ***
 
