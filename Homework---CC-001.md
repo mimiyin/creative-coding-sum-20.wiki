@@ -24,6 +24,7 @@
    * Daniel and Steven -- [BUGSNAX](https://editor.p5js.org/Doughty-SJ/sketches/3VwRvEo-f)
    * Skyler/Maria/George/Yingluo -  [GAMEBOY] https://editor.p5js.org/skylerpierce/sketches/YgR79_HUp
    * Helen, Haoqi -- [Slide Bar](https://editor.p5js.org/HelenWu/sketches/iRpLR_dBw)
+   * Christina && Adam -- [Jitter Wheel Jam](https://editor.p5js.org/adamcolestock/sketches/x6dM_smtD)
 
 ***
 
