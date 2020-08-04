@@ -25,7 +25,7 @@
 * Po-Wen & Monika -- [bouncing strobe light slider](https://editor.p5js.org/Moninika/sketches/4D4RVx-nD)
 * Teddy Guo & Liu Siyan -- [musical controller](https://editor.p5js.org/Teddy-Guo/sketches/ZPdLZxUDK)
 * Parisa Shemshaki -- [Simple Slider](https://editor.p5js.org/parisashem/sketches/NrcNHjsq9)
-* Wenye Xie & Yiqi Wang -- [Flicker Slide](https://editor.p5js.org/wx2011/sketches/YEHbpGcQy)
+* Wenye Xie & Yiqi Wang -- [New Flicker Slide with conditions](https://editor.p5js.org/yw4853/sketches/Sd93ZkFlnT)
 * Hayden Carey & Chris Wray -- [Nested Loops x Rollover](https://editor.p5js.org/haydencarey/sketches/YuTeFwP0Z)
 
 # Week 2-1: Due Monday Aug 3 5PM
