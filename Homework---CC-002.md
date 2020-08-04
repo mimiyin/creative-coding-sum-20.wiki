@@ -2,7 +2,7 @@
 * FROM CLASS:
    * [Slowing down random with frameCount](https://editor.p5js.org/icm4.0/sketches/CJSbrfcsx)
    * [10 columns](https://editor.p5js.org/icm4.0/sketches/pSVe_5Wo1)
-   * [Loop as counter](https://editor.p5js.org/icm4.0/sketches/gDNfFoNbL)
+   * [Loop as counter](https://editor.p5js.org/icm4.0/sketches/Z44M-H1hJ)
 
 * TEST YOURSELF: 
 [Try at least Q1 of the Worksheet](https://docs.google.com/document/d/1Gx_plQTbgCbaeYp-t3XqZuPFdRkqH553_KOtSxO8nL4/edit?usp=sharing) Post a url to your answers on the Google Doc.
