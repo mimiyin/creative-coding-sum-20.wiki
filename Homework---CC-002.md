@@ -27,7 +27,7 @@
 * Parisa Shemshaki -- [Simple Slider](https://editor.p5js.org/parisashem/sketches/NrcNHjsq9)
 * Wenye Xie & Yiqi Wang -- [New Flicker Slide with conditions](https://editor.p5js.org/yw4853/sketches/Sd93ZkFlnT)
 * Hayden Carey & Chris Wray -- [Nested Loops x Rollover](https://editor.p5js.org/haydencarey/sketches/YuTeFwP0Z)
-*Nicoleta -- [Pendulum Slide}(https://editor.p5js.org/wonderlexicon/sketches/SE_K40Ucz)
+* Nicoleta -- [Pendulum Slide](https://editor.p5js.org/wonderlexicon/sketches/SE_K40Ucz)
 
 # Week 2-1: Due Monday Aug 3 5PM
 * FROM CLASS:
