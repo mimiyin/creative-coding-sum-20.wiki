@@ -1,3 +1,14 @@
+# Week 3-1: Due Wednesday Aug 5, 8AM
+* FROM CLASS:
+   * [Slowing down random with frameCount](https://editor.p5js.org/icm4.0/sketches/CJSbrfcsx)
+   * [10 columns](https://editor.p5js.org/icm4.0/sketches/pSVe_5Wo1)
+   * [Loop as counter](https://editor.p5js.org/icm4.0/sketches/gDNfFoNbL)
+
+* TEST YOURSELF: 
+[Try at least Q1 of the Worksheet](https://docs.google.com/document/d/1Gx_plQTbgCbaeYp-t3XqZuPFdRkqH553_KOtSxO8nL4/edit?usp=sharing) Post a url to your answers on the Google Doc.
+
+***
+
 # Week 2-2: Due Monday Aug 3, 5PM
 * FROM CLASS:
    * [Toggling Light Switch](https://editor.p5js.org/icm4.0/sketches/UfQpKjd5K)
