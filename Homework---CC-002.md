@@ -1,4 +1,4 @@
-# Week 3-1: Due Wednesday Aug 5, 8AM
+# Week 3-1: Due Wednesday Aug 5, 5PM
 * FROM CLASS:
    * [Slowing down random with frameCount](https://editor.p5js.org/icm4.0/sketches/CJSbrfcsx)
    * [10 columns](https://editor.p5js.org/icm4.0/sketches/pSVe_5Wo1)
