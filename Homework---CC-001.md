@@ -3,6 +3,7 @@
 # Week 3-2: Due Monday Aug 10, 8AM
 
 * RESOURCES FROM CLASS:
+   * [Loops](https://github.com/mimiyin/creative-coding-sum-20/blob/master/weeks/03_loops.md)
    * [2 Ways to Do Loops](https://editor.p5js.org/icm4.0/sketches/SCqYdmoFk)
    * [Columns and Rows](https://editor.p5js.org/icm4.0/sketches/7CybwOf2l)
 * TEST YOURSELF: Complete the [Worksheet](https://docs.google.com/document/d/1BxK7wE56bwAI7XCdlhmG3z_aT-svPGaWGoeTjdzMxeo/edit?usp=sharing)
