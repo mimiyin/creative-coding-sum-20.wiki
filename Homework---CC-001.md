@@ -1,5 +1,3 @@
-***
-
 # Week 3-2: Due Monday Aug 10, 8AM
 
 * RESOURCES FROM CLASS:
