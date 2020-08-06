@@ -1,4 +1,4 @@
-# Week 3-2: Due Monday Aug 10, 8AM
+# Week 3-2: Due Monday Aug 10, 5PM
 
 * RESOURCES FROM CLASS:
    * [Loops](https://github.com/mimiyin/creative-coding-sum-20/blob/master/weeks/03_loops.md)
