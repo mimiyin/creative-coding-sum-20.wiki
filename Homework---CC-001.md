@@ -25,6 +25,7 @@
 * Daniel Park – [face tracker](https://editor.p5js.org/dp3157/sketches/tTQlDpDjX)
 * Enrique García - [RGBFace](https://editor.p5js.org/egarciaa/sketches/1UBeOowml)
 * Christina - [micloop](https://editor.p5js.org/christinalan/sketches/Z_H29Zh_k)
+* Adam - [Whoa! Color](https://editor.p5js.org/adamcolestock/sketches/Fzey0KV9-)
 
 ***
 
