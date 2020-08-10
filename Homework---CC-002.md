@@ -31,6 +31,9 @@
    * Teddy-- (https://editor.p5js.org/Teddy-Guo/sketches/AuMb6WRJJ)
    * Parisa -- [Attempted Connect 4](https://editor.p5js.org/parisashem/sketches/u6vwMCPsx)
    * Yiqi Wang --[colorful cubes](https://editor.p5js.org/yw4853/sketches/Xm1lBlO4S)
+   * Yiru Lu --[re-writing circle](https://editor.p5js.org/Yiru/sketches/DweQbOF0y)
+
+
 
 ***
 
