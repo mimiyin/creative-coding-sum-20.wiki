@@ -28,6 +28,7 @@
 * Adam - [Whoa! Color](https://editor.p5js.org/adamcolestock/sketches/Fzey0KV9-)
 * Skyler - [Pin Stripe](https://editor.p5js.org/skylerpierce/sketches/uBUg6Hezl)
 * Helen - [Loop](https://editor.p5js.org/HelenWu/sketches/E2PaVOlZb)
+* Michael - [SolLeWitt Reworked](https://editor.p5js.org/mikemorran/sketches/IhjaeqxlU)
 
 ***
 
