@@ -32,6 +32,8 @@
    * Parisa -- [Attempted Connect 4](https://editor.p5js.org/parisashem/sketches/u6vwMCPsx)
    * Yiqi Wang --[colorful cubes](https://editor.p5js.org/yw4853/sketches/Xm1lBlO4S)
    * Yiru Lu --[re-writing circle](https://editor.p5js.org/Yiru/sketches/DweQbOF0y)
+   * Hongyi Zhang -- [Cross with repetition](https://editor.p5js.org/Hongyi_Zhang/sketches/YvNz6l0pv)
+
 
 
 
