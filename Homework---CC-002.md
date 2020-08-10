@@ -34,6 +34,7 @@
    * Yiru Lu --[re-writing circle](https://editor.p5js.org/Yiru/sketches/DweQbOF0y)
    * Hongyi Zhang -- [Cross with repetition](https://editor.p5js.org/Hongyi_Zhang/sketches/YvNz6l0pv)
    * Chris Wray -- [[Color Grid](https://editor.p5js.org/cw3467/sketches/ydQS35jWM)]
+   * Jay Mollica -- [not my greatest loop](https://editor.p5js.org/jaymollica/sketches/WUkj9_GKt)
 
 
 
