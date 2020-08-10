@@ -29,6 +29,7 @@
 * Skyler - [Pin Stripe](https://editor.p5js.org/skylerpierce/sketches/uBUg6Hezl)
 * Helen - [Loop](https://editor.p5js.org/HelenWu/sketches/E2PaVOlZb)
 * Michael - [SolLeWitt Reworked](https://editor.p5js.org/mikemorran/sketches/IhjaeqxlU)
+* Maria - [color loops](https://editor.p5js.org/maria_maciak_/sketches/u76jgLxlS)
 
 ***
 
@@ -71,6 +72,7 @@
    * Helen, Haoqi -- [Slide Bar](https://editor.p5js.org/HelenWu/sketches/iRpLR_dBw)
    * Christina && Adam -- [Jitter Wheel Jam](https://editor.p5js.org/adamcolestock/sketches/x6dM_smtD)
    * Julia -- [slider shape](https://editor.p5js.org/jam1439/sketches/A8MC9hWMm)
+
 
 
 ***
