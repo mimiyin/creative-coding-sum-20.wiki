@@ -25,8 +25,8 @@
    * Benoit Belsot https://editor.p5js.org/bb3243/sketches/NJ9T3t6bZ
    * Monika -- [Spotless attention], (https://editor.p5js.org/Moninika/sketches/TSzROt4AJ)
    * Liu Siyan -- [Star sky], (https://editor.p5js.org/sl8092/sketches/vBEYSVFkT)
-   * Li Shu -- (https://editor.p5js.org/ss-cmd/sketches/2J-9JWyVw)
    * Hayden Carey -- [Colorful Hyper Speed] (https://editor.p5js.org/haydencarey/sketches/u_BrtXcJS
+   * Li Shu -- (https://editor.p5js.org/ss-cmd/sketches/2J-9JWyVw)
    * Wenye Xie--[Lights] (https://editor.p5js.org/wx2011/sketches/5RZVzPTVb)
    * Teddy-- (https://editor.p5js.org/Teddy-Guo/sketches/AuMb6WRJJ)
    * Parisa -- [Attempted Connect 4](https://editor.p5js.org/parisashem/sketches/u6vwMCPsx)
