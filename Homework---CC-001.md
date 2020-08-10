@@ -1,3 +1,13 @@
+# Week 4-1: Due Wednesday Aug 12, 8AM
+* RESOURCES FROM CLASS:
+   * [Checkerboard Solution](https://editor.p5js.org/icm4.0/sketches/R-YtRjQQa)
+   * [3 Kinds of Functions](https://editor.p5js.org/icm4.0/sketches/UsxXjqssf)
+   * [Portable add() function](https://editor.p5js.org/icm4.0/sketches/9U6jfL6y_)
+
+* TEST YOURSELF: Try to get through questions 1 and 2 [Worksheet](https://docs.google.com/document/d/1BxK7wE56bwAI7XCdlhmG3z_aT-svPGaWGoeTjdzMxeo/edit?usp=sharing)
+
+***
+
 # Week 3-2: Due Monday Aug 10, 8AM
 
 * RESOURCES FROM CLASS:
