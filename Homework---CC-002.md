@@ -29,6 +29,7 @@
    * Hayden Carey -- [Colorful Hyper Speed] (https://editor.p5js.org/haydencarey/sketches/u_BrtXcJS
    * Wenye Xie--[Lights] (https://editor.p5js.org/wx2011/sketches/5RZVzPTVb)
    * Teddy-- (https://editor.p5js.org/Teddy-Guo/sketches/AuMb6WRJJ)
+   * Parisa -- [Attempted Connect 4](https://editor.p5js.org/parisashem/sketches/u6vwMCPsx)
 ***
 
 # Week 3-1: Due Wednesday Aug 5, 5PM
