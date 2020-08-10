@@ -33,7 +33,7 @@
    * Yiqi Wang --[colorful cubes](https://editor.p5js.org/yw4853/sketches/Xm1lBlO4S)
    * Yiru Lu --[re-writing circle](https://editor.p5js.org/Yiru/sketches/DweQbOF0y)
    * Hongyi Zhang -- [Cross with repetition](https://editor.p5js.org/Hongyi_Zhang/sketches/YvNz6l0pv)
-   * Chris Wray -- [https://editor.p5js.org/cw3467/sketches/ydQS35jWM]
+   * Chris Wray -- [[Color Grid](https://editor.p5js.org/cw3467/sketches/ydQS35jWM)]
 
 
 
