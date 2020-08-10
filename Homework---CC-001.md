@@ -30,6 +30,7 @@
 * Helen - [Loop](https://editor.p5js.org/HelenWu/sketches/E2PaVOlZb)
 * Michael - [SolLeWitt Reworked](https://editor.p5js.org/mikemorran/sketches/IhjaeqxlU)
 * Maria - [color loops](https://editor.p5js.org/maria_maciak_/sketches/u76jgLxlS)
+* Haoqi - [spaces](https://editor.p5js.org/xhq4300966/sketches/H62COSZ3z)
 
 ***
 
