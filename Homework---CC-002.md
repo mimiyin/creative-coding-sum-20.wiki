@@ -28,7 +28,7 @@
    * Li Shu -- (https://editor.p5js.org/ss-cmd/sketches/2J-9JWyVw)
    * Hayden Carey -- [Colorful Hyper Speed] (https://editor.p5js.org/haydencarey/sketches/u_BrtXcJS
    * Wenye Xie--[Lights] (https://editor.p5js.org/wx2011/sketches/5RZVzPTVb)
-
+   * Teddy-- (https://editor.p5js.org/Teddy-Guo/sketches/AuMb6WRJJ)
 ***
 
 # Week 3-1: Due Wednesday Aug 5, 5PM
