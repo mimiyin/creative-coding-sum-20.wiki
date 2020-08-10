@@ -27,7 +27,7 @@
 * Christina - [micloop](https://editor.p5js.org/christinalan/sketches/Z_H29Zh_k)
 * Adam - [Whoa! Color](https://editor.p5js.org/adamcolestock/sketches/Fzey0KV9-)
 * Skyler - [Pin Stripe](https://editor.p5js.org/skylerpierce/sketches/uBUg6Hezl)
-* Helen - [Loop] (https://editor.p5js.org/HelenWu/sketches/E2PaVOlZb)
+* Helen - [Loop](https://editor.p5js.org/HelenWu/sketches/E2PaVOlZb)
 
 ***
 
