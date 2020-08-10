@@ -26,8 +26,8 @@
    * Monika -- [Spotless attention], (https://editor.p5js.org/Moninika/sketches/TSzROt4AJ)
    * Liu Siyan -- [Star sky], (https://editor.p5js.org/sl8092/sketches/vBEYSVFkT)
    * Li Shu -- (https://editor.p5js.org/ss-cmd/sketches/2J-9JWyVw)
-   * Hayden Carey -- [Colorful Hyper Speed] (https://editor.p5js.org/haydencarey/sketches/u_BrtXcJS)
-
+   * Hayden Carey -- [Colorful Hyper Speed] (https://editor.p5js.org/haydencarey/sketches/u_BrtXcJS
+   *Wenye Xie--[Lights],(https://editor.p5js.org/wx2011/sketches/5RZVzPTVb)
 
 ***
 
