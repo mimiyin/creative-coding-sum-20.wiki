@@ -2,7 +2,7 @@
 * RESOURCES:
    - [Functions](https://github.com/mimiyin/creative-coding-sum-20/blob/master/weeks/04_functions.md)
    - [Zoog Functions - 4 Approaches](https://editor.p5js.org/icm4.0/sketches/7drUsD59I)
-   - [bounce()](https://editor.p5js.org/icm4.0/sketches/9dQ33yiF_)
+   - [bounce()](https://editor.p5js.org/icm4.0/sketches/9dQ33yiF_) - What's not getting updated to make this work?
 
 * TEST YOURSELF
    - Finish up the [Worksheet](https://docs.google.com/document/d/1f5drkKlqpc9WSuY8dN-71UktkNxnOabbNevrnpgulBw/edit?usp=sharing)
