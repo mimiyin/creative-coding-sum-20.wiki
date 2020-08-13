@@ -1,3 +1,37 @@
+# Week 4-2 Due Monday Aug 17, 5PM
+* RESOURCES:
+   - [Functions](https://github.com/mimiyin/creative-coding-sum-20/blob/master/weeks/04_functions.md)
+   - [Zoog Functions - 4 Approaches](https://editor.p5js.org/icm4.0/sketches/7drUsD59I)
+   - [bounce()](https://editor.p5js.org/icm4.0/sketches/ewONAb0i1)
+
+* TEST YOURSELF
+   - Finish up the [Worksheet](https://docs.google.com/document/d/14iCCCjt-tOSjCVnd9NHIA4QgRiqq_Cv3J5j_IAZqvPw/edit?usp=sharing)
+
+* DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
+     - Reorganize "groups of variables" into objects. | [How to do this.](https://www.youtube.com/watch?v=-e5h4IGKZRY)
+     - Break code out of `setup()` and `draw()` into functions.
+     - Use a function to draw a complex design multiple times with different arguments.
+     - If you are feeling ambitious, try embedding a function into an object.
+
+* FINAL PROJECT PREP: Pick something you've already done to present in class (5 minutes) next Wednesday. You can use your function() homework as an excuse to clean up the code and get a better handle on what's going on. It's an opportunity for you to make use of the new vocabulary you've acquired to talk about what's going on in your work.  
+
+* READ / WATCH
+   - [Videos 2.3, 6.1-6.3, 7.1-7.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~1 hour)
+   - Go further: [Videos 7.4 - 7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~1h 15m)
+   - [More resources and code examples](https://github.com/ITPNYU/ICM-2019-Code/blob/master/weeks/06_objects.md)
+   - Getting Started with p5.js chapters 10-11
+
+* Examples
+   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
+   - Video Examples for [Objects](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/06) and [Arrays](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/07)
+   - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
+
+ * ASK
+    * Post at least 1 question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 # Week 4-1: Due Wednesday Aug 12, 5PM
 
 * RESOURCES FROM CLASS:
