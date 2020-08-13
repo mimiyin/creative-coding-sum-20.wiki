@@ -1,4 +1,4 @@
-# Week 4
+# Week 4-2 Due Monday Aug 17, 8AM
 * RESOURCES:
    - [Functions](https://github.com/mimiyin/creative-coding-sum-20/blob/master/weeks/04_functions.md)
    - [Zoog Functions - 4 Approaches](https://editor.p5js.org/icm4.0/sketches/7drUsD59I)
