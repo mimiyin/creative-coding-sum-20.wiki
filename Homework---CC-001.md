@@ -13,6 +13,8 @@
      - Use a function to draw a complex design multiple times with different arguments.
      - If you are feeling ambitious, try embedding a function into an object.
 
+* FINAL PROJECT PREP: Pick something you've already done to present in class (5 minutes) next Wednesday. You can use your function() homework as an excuse to clean up the code and get a better handle on what's going on. It's an opportunity for you to make use of the new vocabulary you've acquired to talk about what's going on in your work.  
+
 * READ / WATCH
    - [Videos 2.3, 6.1-6.3, 7.1-7.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~1 hour)
    - Go further: [Videos 7.4 - 7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)(~1h 15m)
