@@ -33,6 +33,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Helen Wu -- [Loop](https://editor.p5js.org/HelenWu/sketches/-nezfg-F3)
+   * Michael -- [Updated Fractal Tree and Slider](https://editor.p5js.org/mikemorran/sketches/OF08K8hB3)
 
 ***
 
