@@ -35,7 +35,7 @@
 * Monika Lin -- (https://editor.p5js.org/Moninika/sketches/gnk18V4Nf), [moving triangles]
 * Liu Siyan -- [Little girl](https://editor.p5js.org/sl8092/sketches/k7XkZpu_5) 
 * Benoit Belsot (https://editor.p5js.org/bb3243/sketches/g7euaQ6fC)
-* Teddy [https://editor.p5js.org/Teddy-Guo/sketches/OCVNNuwmY]
+* Teddy ( https://editor.p5js.org/Teddy-Guo/sketches/OCVNNuwmY )
 # Week 4-1: Due Wednesday Aug 12, 5PM
 
 * RESOURCES FROM CLASS:
