@@ -38,6 +38,7 @@
    * Steven -- [Shapes and Line](https://editor.p5js.org/Doughty-SJ/sketches/AAJacWGUs)
    * Enrique -- [Color tri-Slider](https://editor.p5js.org/egarciaa/sketches/dOpesbkZq)
    * Daniel -- [pixel scramble](https://editor.p5js.org/dp3157/sketches/JJqNiV8-W)
+   * Juju  -- [pop the balloon](https://editor.p5js.org/jam1439/sketches/idYIAskUY)
 
 
 
