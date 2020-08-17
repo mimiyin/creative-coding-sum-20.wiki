@@ -37,6 +37,7 @@
 * Benoit Belsot (https://editor.p5js.org/bb3243/sketches/g7euaQ6fC)
 * Teddy ( https://editor.p5js.org/Teddy-Guo/sketches/OCVNNuwmY )
 * Po-Wen (https://editor.p5js.org/Powenshih/sketches/ctipwxnGG)
+* Parisa [Robot Stache](https://editor.p5js.org/parisashem/sketches/HzsPeqh4P)
 # Week 4-1: Due Wednesday Aug 12, 5PM
 
 * RESOURCES FROM CLASS:
