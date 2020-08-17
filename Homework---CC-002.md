@@ -34,6 +34,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 * Monika Lin -- (https://editor.p5js.org/Moninika/sketches/gnk18V4Nf), [moving triangles]
 * Liu Siyan -- [Little girl](https://editor.p5js.org/sl8092/sketches/k7XkZpu_5) 
+* Benoit Belsot (https://editor.p5js.org/bb3243/sketches/g7euaQ6fC)
 # Week 4-1: Due Wednesday Aug 12, 5PM
 
 * RESOURCES FROM CLASS:
