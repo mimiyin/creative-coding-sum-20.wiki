@@ -36,7 +36,7 @@
    * Michael -- [Updated Fractal Tree and Slider](https://editor.p5js.org/mikemorran/sketches/OF08K8hB3)
    * Christina -- [updated loop](https://editor.p5js.org/christinalan/sketches/1BCRB9dvr)
    * Steven -- [Shapes and Line](https://editor.p5js.org/Doughty-SJ/sketches/AAJacWGUs)
-   * Enrique -- [Color and shape Slider](https://editor.p5js.org/egarciaa/sketches/dOpesbkZq)
+   * Enrique -- [Color tri-Slider](https://editor.p5js.org/egarciaa/sketches/dOpesbkZq)
 
 
 
