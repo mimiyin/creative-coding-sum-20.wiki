@@ -38,6 +38,7 @@
 * Teddy ( https://editor.p5js.org/Teddy-Guo/sketches/OCVNNuwmY )
 * Po-Wen (https://editor.p5js.org/Powenshih/sketches/ctipwxnGG)
 * Parisa [Robot Stache](https://editor.p5js.org/parisashem/sketches/HzsPeqh4P)
+* Chris Wray [P. Portrait](https://editor.p5js.org/cw3467/sketches/pKjgheCri)
 # Week 4-1: Due Wednesday Aug 12, 5PM
 
 * RESOURCES FROM CLASS:
