@@ -1,10 +1,11 @@
 # Week 5
-# RESOURCES:
-* [Objects and Arrays](https://github.com/mimiyin/creative-coding-sum-20/blob/master/weeks/05_objects.md)
-* [Portable bounce() function completed](https://editor.p5js.org/icm4.0/sketches/ZZpyFEB7e)
-* [Lots of balls - Arrays of Ball Variables to Array of Ball Objects](https://editor.p5js.org/icm4.0/sketches/gpoEOAwQV)
-* [Loop Final](https://editor.p5js.org/icm4.0/sketches/VoWpAFGRm)
-* [More on `for in` loop syntax](https://www.youtube.com/watch?v=Y8sMnRQYr3c&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=8s)
+
+* RESOURCES:
+   * [Objects and Arrays](https://github.com/mimiyin/creative-coding-sum-20/blob/master/weeks/05_objects.md)
+   * [Portable bounce() function completed](https://editor.p5js.org/icm4.0/sketches/ZZpyFEB7e)
+   * [Lots of balls - Arrays of Ball Variables to Array of Ball Objects](https://editor.p5js.org/icm4.0/sketches/gpoEOAwQV)
+   * [Loop Final](https://editor.p5js.org/icm4.0/sketches/VoWpAFGRm)
+   * [More on `for in` loop syntax](https://www.youtube.com/watch?v=Y8sMnRQYr3c&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=8s)
 
 * TEST YOURSELF
    * [Completely optional worksheet to solidify your knowledge of Objects and Arrays](https://docs.google.com/document/d/1XelLe_yLerRxcW6QlsOm4KSuBcnntcXH_uPB1trabQI/edit#)
