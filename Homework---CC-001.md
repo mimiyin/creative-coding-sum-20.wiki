@@ -91,6 +91,7 @@
 * Haoqi - [spaces](https://editor.p5js.org/xhq4300966/sketches/H62COSZ3z)
 * Steven - [Line Break](https://editor.p5js.org/Doughty-SJ/sketches/nW-KSV5-o)
 * Dorian - [optical illusion](https://wp.nyu.edu/dorianjanezic/optical-illusion/)
+* Yingluo - [repeating line cubes] https://editor.p5js.org/fishyuyingluo5/sketches/GF-UpXAEB
 
 ***
 
