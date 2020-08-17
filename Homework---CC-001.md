@@ -3,7 +3,7 @@
 * RESOURCES:
    * [Objects and Arrays](https://github.com/mimiyin/creative-coding-sum-20/blob/master/weeks/05_objects.md)
    * [Portable bounce() function completed](https://editor.p5js.org/icm4.0/sketches/ZZpyFEB7e)
-   * [Lots of balls - Arrays of Ball Variables to Array of Ball Objects](https://editor.p5js.org/icm4.0/sketches/gpoEOAwQV)
+   * [Lots of balls - Arrays of Ball Variables to Array of Ball Objects](https://editor.p5js.org/icm4.0/sketches/gpoEOAwQV) | [Miro Board](https://miro.com/app/board/o9J_kn7cLss=/)
    * [Loop Final](https://editor.p5js.org/icm4.0/sketches/VoWpAFGRm)
    * [More on `for in` loop syntax](https://www.youtube.com/watch?v=Y8sMnRQYr3c&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=8s)
 
