@@ -40,7 +40,7 @@
    * Daniel -- [pixel scramble](https://editor.p5js.org/dp3157/sketches/JJqNiV8-W)
    * Juju  -- [pop the balloon](https://editor.p5js.org/jam1439/sketches/idYIAskUY)
    * Adam  -- [Color Flip Tile](https://editor.p5js.org/adamcolestock/sketches/3xS8b_ndP)
-
+   * Kelsie -- [Self Portrait III](https://editor.p5js.org/kelsie.smith67/sketches/jBbMdRjz_) 
 
 
 
