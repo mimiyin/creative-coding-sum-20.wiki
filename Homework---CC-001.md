@@ -1,3 +1,28 @@
+# Week 5
+# RESOURCES:
+   * [Objects and Arrays](https://github.com/mimiyin/creative-coding-sum-20/blob/master/weeks/05_objects.md)
+   * [Portable bounce() function completed](https://editor.p5js.org/icm4.0/sketches/ZZpyFEB7e)
+   * [Lots of balls - Arrays of Ball Variables to Array of Ball Objects](https://editor.p5js.org/icm4.0/sketches/gpoEOAwQV)
+   * [Loop Final](https://editor.p5js.org/icm4.0/sketches/VoWpAFGRm)
+   * [More on `for in` loop syntax](https://www.youtube.com/watch?v=Y8sMnRQYr3c&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=8s)
+
+* TEST YOURSELF
+   * [Completely optional worksheet to solidify your knowledge of Objects and Arrays](https://docs.google.com/document/d/1XelLe_yLerRxcW6QlsOm4KSuBcnntcXH_uPB1trabQI/edit#)
+
+* ASK
+    * Post a question on [Discourse](https://discourse.imany.io/) with the tag _creativecoding_ Please feel free to answer each other's questions. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+* DO
+   * Prepare a 5 minute presentation of code you have written to the class on Wednesday.
+   * Spend time demo-ing it. If it's interactive, deconstruct the interaction for us. What interesting effects can you produce?
+   * Focus on the part of your code where you made choices. (e.g. Line 29 of [Loop Final](https://editor.p5js.org/icm4.0/sketches/VoWpAFGRm))
+   * As much as possible, write out what you're going to say and post links to both the code and your presentation plan.
+
+#### Homework Links
+   * Your Name -- [Title of Presentation](Link to Presentation), [Title of Sketch](Link to Sketch) -- any other comments
+
+***
+
 # Week 4-2 Due Monday Aug 17, 8AM
 * RESOURCES:
    - [Functions](https://github.com/mimiyin/creative-coding-sum-20/blob/master/weeks/04_functions.md)
