@@ -26,6 +26,7 @@
    * Juju -- [pop the balloon](https://docs.google.com/presentation/d/1Sd01UkYm2bgmCjN2gzF-WNLDZZLLPJeCkrgUO2cHAjo/edit#slide=id.p), [pop the balloon](https://editor.p5js.org/jam1439/sketches/096Hsqmor)
    * Enrique -- [Exploding mirror](https://editor.p5js.org/egarciaa/sketches/1QXkcSGZp)
    * Kelsie -- [Portrait](https://editor.p5js.org/kelsie.smith67/sketches/jBbMdRjz_)
+   * Dorian -- [enigma](https://editor.p5js.org/dtj5179/sketches/oXuf-3H7Q)
 ***
 
 # Week 4-2 Due Monday Aug 17, 8AM
