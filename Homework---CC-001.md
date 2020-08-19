@@ -31,6 +31,13 @@
    * Adam  -- [RGB FlipTile Blog Post](https://wp.nyu.edu/adamcolestock/creative-coding-week-4-rgb-fliptile/) -- [RGB FlipTile](https://editor.p5js.org/adamcolestock/sketches/3xS8b_ndP)
    * Christina -- [mic] (https://editor.p5js.org/christinalan/sketches/1BCRB9dvr)
    * Haoqi -- [Baby2](https://editor.p5js.org/xhq4300966/sketches/McR600e9O)
+   * Daniel 
+   * George 
+   * Maria 
+   * Sakar  
+   * Steven 
+   * Yingluo 
+
 ***
 
 # Week 4-2 Due Monday Aug 17, 8AM
