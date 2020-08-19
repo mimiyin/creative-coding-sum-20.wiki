@@ -24,6 +24,7 @@
    * Monika Lin -- [Moving Triangles](http://wp.nyu.edu/tischschoolofthearts-monikalin/moving-triangles-creative-coding/), [Moving Triangles](https://editor.p5js.org/Moninika/sketches/ONXJzANBT)
    * Hongyi -- [Title of Presentation](Link to Presentation), [Hypnosis](https://editor.p5js.org/Hongyi_Zhang/sketches/NX6snHLyo)
    * Benoit Belsot [Blog](https://wp.nyu.edu/benoitbelsot/)[Code](https://editor.p5js.org/bb3243/sketches/ZyeQ3TmLe)
+   * Yiru -- [Keep it calm](https://wp.nyu.edu/tischschoolofthearts-yiru_lu/creative-coding-visual-art/),[Code]https://editor.p5js.org/Yiru/sketches/wP-fzyUIs
 ***
 
 # Week 4-2 Due Monday Aug 17, 5PM
