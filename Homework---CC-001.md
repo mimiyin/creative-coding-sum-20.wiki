@@ -22,7 +22,7 @@
 #### Homework Links
    * Your Name -- [Title of Presentation](Link to Presentation), [Title of Sketch](Link to Sketch) -- any other comments
    * Michael -- [Fractal Tree Final Project](https://editor.p5js.org/mikemorran/sketches/OF08K8hB3)
-   * Helen -- [Blog](https://wp.nyu.edu/nyushanghai-chenyuan_wu/category/low-res-posts/creative-coding/), [Bullet](https://editor.p5js.org/HelenWu/sketches/EGdO2x5SO)
+   * Helen -- [Bullet Blog Post](https://wp.nyu.edu/nyushanghai-chenyuan_wu/category/low-res-posts/creative-coding/), [Bullet](https://editor.p5js.org/HelenWu/sketches/EGdO2x5SO)
    * Steven  -- [Line Breaker] (https://editor.p5js.org/Doughty-SJ/sketches/AAJacWGUs)
    * Juju -- [pop the balloon](https://docs.google.com/presentation/d/1Sd01UkYm2bgmCjN2gzF-WNLDZZLLPJeCkrgUO2cHAjo/edit#slide=id.p), [pop the balloon](https://editor.p5js.org/jam1439/sketches/096Hsqmor)
    * Enrique -- [Exploding mirror](https://editor.p5js.org/egarciaa/sketches/1QXkcSGZp)
