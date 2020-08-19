@@ -23,7 +23,7 @@
    * Your Name -- [Title of Presentation](Link to Presentation), [Title of Sketch](Link to Sketch) -- any other comments
    * Michael -- [Fractal Tree Final Project](https://editor.p5js.org/mikemorran/sketches/OF08K8hB3)
    * Steven  -- [Line Breaker] (https://editor.p5js.org/Doughty-SJ/sketches/AAJacWGUs)
-
+   * Juju -- [pop the balloon](https://docs.google.com/presentation/d/1Sd01UkYm2bgmCjN2gzF-WNLDZZLLPJeCkrgUO2cHAjo/edit#slide=id.p), [pop the balloon](https://editor.p5js.org/jam1439/sketches/096Hsqmor)
 ***
 
 # Week 4-2 Due Monday Aug 17, 8AM
