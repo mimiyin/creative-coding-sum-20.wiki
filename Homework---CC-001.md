@@ -32,7 +32,7 @@
    * Christina -- [mic] (https://editor.p5js.org/christinalan/sketches/1BCRB9dvr)
    * Haoqi -- [Baby2](https://editor.p5js.org/xhq4300966/sketches/McR600e9O)
    * Daniel 
-   * George 
+   * George - [city nightscape redux] https://editor.p5js.org/n1n0brav0/sketches/m8QtsqaYo 
    * Maria --- https://editor.p5js.org/maria_maciak_/sketches/FQnw04d6f (not working correctly as of yet)
    * Sakar  
    * Steven 
