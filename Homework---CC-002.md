@@ -30,7 +30,7 @@
 (https://editor.p5js.org/wx2011/sketches/AZ5Ey1NTx)
    * Yiqi Wang-- (https://editor.p5js.org/yw4853/sketches/J8Nw3WvHP),
    * Chris Wray -- ([Back here again](https://editor.p5js.org/cw3467/sketches/ZKqsoheC6)
-   * Li--moonslider (https://editor.p5js.org/Yiru/sketches/wP-fzyUIs)
+   * Li--moonslider (https://editor.p5js.org/ss-cmd/sketches/kuwPjcstR)
 
 ***
 
