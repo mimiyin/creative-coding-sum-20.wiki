@@ -29,6 +29,7 @@
    * Wenye--[BLOG](https://wp.nyu.edu/wenyexie/2020/08/19/creative-coding-final-project-the-rain/),
 (https://editor.p5js.org/wx2011/sketches/AZ5Ey1NTx)
    * Yiqi Wang-- (https://editor.p5js.org/yw4853/sketches/J8Nw3WvHP),
+   * Chris Wray -- ([Back here again](https://editor.p5js.org/cw3467/sketches/ZKqsoheC6)
 
 ***
 
