@@ -28,6 +28,7 @@
    * Parisa -- [Let's Play blog](https://pshemshaki.wordpress.com/2020/08/19/i-want-to-play-a-game/), [Connect 4](https://editor.p5js.org/parisashem/sketches/1y-2vyi8W)
    * Wenye--[BLOG](https://wp.nyu.edu/wenyexie/2020/08/19/creative-coding-final-project-the-rain/),
 (https://editor.p5js.org/wx2011/sketches/AZ5Ey1NTx)
+   *Yiqi Wang-- (https://editor.p5js.org/yw4853/sketches/J8Nw3WvHP),
 
 ***
 
