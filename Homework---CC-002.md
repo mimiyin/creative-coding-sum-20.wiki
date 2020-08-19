@@ -26,6 +26,8 @@
    * Benoit Belsot [Blog](https://wp.nyu.edu/benoitbelsot/)[Code](https://editor.p5js.org/bb3243/sketches/ZyeQ3TmLe)
    * Yiru -- [Keep it calm](https://wp.nyu.edu/tischschoolofthearts-yiru_lu/creative-coding-visual-art/),[Code]https://editor.p5js.org/Yiru/sketches/wP-fzyUIs
    * Parisa -- [Let's Play blog](https://pshemshaki.wordpress.com/2020/08/19/i-want-to-play-a-game/), [Connect 4](https://editor.p5js.org/parisashem/sketches/1y-2vyi8W)
+   * Wenye--[BLOG](https://wp.nyu.edu/wenyexie/2020/08/19/creative-coding-final-project-the-rain/),
+(https://editor.p5js.org/wx2011/sketches/AZ5Ey1NTx)
 
 ***
 
