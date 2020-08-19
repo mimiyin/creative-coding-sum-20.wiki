@@ -36,7 +36,7 @@
    * Maria --- https://editor.p5js.org/maria_maciak_/sketches/FQnw04d6f (not working correctly as of yet)
    * Sakar  
    * Steven 
-   * Yingluo 
+   * Yingluo -- https://editor.p5js.org/fishyuyingluo5/sketches/qpia_3P_6
 
 ***
 
