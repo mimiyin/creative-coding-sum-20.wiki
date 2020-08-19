@@ -22,7 +22,7 @@
 #### Homework Links
    * Your Name -- [Title of Presentation](Link to Presentation), [Title of Sketch](Link to Sketch) -- any other comments
    * Monika Lin -- [Moving Triangles](http://wp.nyu.edu/tischschoolofthearts-monikalin/moving-triangles-creative-coding/), [Moving Triangles](https://editor.p5js.org/Moninika/sketches/ONXJzANBT)
-   * Hongyi -- [Title of Presentation](Link to Presentation), [Hypnosis](https://editor.p5js.org/Hongyi_Zhang/sketches/NX6snHLyo)
+   * Hongyi -- [Creative Coding Final Homework [Hypnosis Machine]](https://wp.nyu.edu/tischschoolofthearts-hongyizhang/creative-coding-final-homework-hypnosis-machine/), [Hypnosis Machine](https://editor.p5js.org/Hongyi_Zhang/sketches/NX6snHLyo)
    * Benoit Belsot [Blog](https://wp.nyu.edu/benoitbelsot/)[Code](https://editor.p5js.org/bb3243/sketches/ZyeQ3TmLe)
    * Yiru -- [Keep it calm](https://wp.nyu.edu/tischschoolofthearts-yiru_lu/creative-coding-visual-art/),[Code]https://editor.p5js.org/Yiru/sketches/wP-fzyUIs
 ***
