@@ -33,7 +33,7 @@
    * Haoqi -- [Baby2](https://editor.p5js.org/xhq4300966/sketches/McR600e9O)
    * Daniel 
    * George 
-   * Maria 
+   * Maria --- https://editor.p5js.org/maria_maciak_/sketches/FQnw04d6f (not working correctly as of yet)
    * Sakar  
    * Steven 
    * Yingluo 
