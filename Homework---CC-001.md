@@ -72,6 +72,7 @@
    * Adam  -- [Color Flip Tile](https://editor.p5js.org/adamcolestock/sketches/3xS8b_ndP)
    * Kelsie -- [Self Portrait III](https://editor.p5js.org/kelsie.smith67/sketches/jBbMdRjz_) 
    * Dorian -- [trigonometry](https://editor.p5js.org/dtj5179/sketches/V2wgvXXYr)
+  
 
 
 ***
