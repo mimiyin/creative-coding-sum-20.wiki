@@ -32,7 +32,6 @@
    * Chris Wray -- ([Back here again](https://editor.p5js.org/cw3467/sketches/ZKqsoheC6)
    * Li--moonslider [BLOG](https://wp.nyu.edu/tischschoolofthearts-shuxiaoshushu/final-project-moon-slider/),(https://editor.p5js.org/ss-cmd/sketches/kuwPjcstR)
    * Hayden--Therapeutic Ripples (https://editor.p5js.org/haydencarey/sketches/0TCensYLf)
-   * Jay 
    * Siyan--calligraphy（https://editor.p5js.org/sl8092/sketches/eP1purIKt）
    * Teddy-- [rotate & grow](https://editor.p5js.org/Teddy-Guo/sketches/BWVsbEdA2)
    * Po-Wen -- (https://editor.p5js.org/Powenshih/sketches/I7cH5yYim)
