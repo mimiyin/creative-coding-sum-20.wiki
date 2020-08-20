@@ -34,7 +34,7 @@
    * Daniel -- [scramble](https://editor.p5js.org/dp3157/sketches/JJqNiV8-W)
    * George - [city nightscape redux] https://editor.p5js.org/n1n0brav0/sketches/m8QtsqaYo 
    * Maria --- https://editor.p5js.org/maria_maciak_/sketches/FQnw04d6f (not working correctly as of yet)
-   * Sakar  
+   * Sakar -- https://editor.p5js.org/P54Yeti/sketches/CQm5Er-Bp
    * Yingluo -- https://editor.p5js.org/fishyuyingluo5/sketches/qpia_3P_6
    * Skyler
 
