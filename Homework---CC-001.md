@@ -31,7 +31,7 @@
    * Adam  -- [RGB FlipTile Blog Post](https://wp.nyu.edu/adamcolestock/creative-coding-week-4-rgb-fliptile/) -- [RGB FlipTile](https://editor.p5js.org/adamcolestock/sketches/3xS8b_ndP)
    * Christina -- [mic] (https://editor.p5js.org/christinalan/sketches/1BCRB9dvr)
    * Haoqi -- [Baby2](https://editor.p5js.org/xhq4300966/sketches/McR600e9O)
-   * Daniel 
+   * Daniel -- [scramble](https://editor.p5js.org/dp3157/sketches/JJqNiV8-W)
    * George - [city nightscape redux] https://editor.p5js.org/n1n0brav0/sketches/m8QtsqaYo 
    * Maria --- https://editor.p5js.org/maria_maciak_/sketches/FQnw04d6f (not working correctly as of yet)
    * Sakar  
