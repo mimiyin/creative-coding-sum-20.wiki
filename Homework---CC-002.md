@@ -36,6 +36,7 @@
    * Siyan--calligraphy（https://editor.p5js.org/sl8092/sketches/eP1purIKt）
    * Teddy-- [rotate & grow](https://editor.p5js.org/Teddy-Guo/sketches/BWVsbEdA2)
    * Po-Wen -- (https://editor.p5js.org/Powenshih/sketches/I7cH5yYim)
+   * Jay -- [homage to bird dog](https://editor.p5js.org/jaymollica/sketches/jPG9eEkF6)
 
 ***
 
