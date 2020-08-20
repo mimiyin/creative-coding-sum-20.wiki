@@ -31,10 +31,10 @@
    * Yiqi Wang-- (https://editor.p5js.org/yw4853/sketches/J8Nw3WvHP),
    * Chris Wray -- ([Back here again](https://editor.p5js.org/cw3467/sketches/ZKqsoheC6)
    * Li--moonslider (https://editor.p5js.org/ss-cmd/sketches/kuwPjcstR)
-   * Hayden Therapeutic Ripples (https://editor.p5js.org/ss-cmd/sketches/kuwPjcstR)
+   * Hayden 
    * Jay 
    * Siyan--calligraphy（https://editor.p5js.org/sl8092/sketches/eP1purIKt）
-   * Teddy--rotate & grow （https://editor.p5js.org/Teddy-Guo/sketches/BWVsbEdA2） 
+   * Teddy-- [rotate & grow](https://editor.p5js.org/Teddy-Guo/sketches/BWVsbEdA2)
    * Po-Wen -- (https://editor.p5js.org/Powenshih/sketches/I7cH5yYim)
 
 ***
